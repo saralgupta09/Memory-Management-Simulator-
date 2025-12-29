@@ -1038,4 +1038,4 @@ if (size > mem.total_memory()) {
 
 ---
 
-For more information, see the [README.md](README.md) for architecture details and design principles.
+For more information, see the [README.md](README.md) for architecture details and design principles.Updated API documentation
