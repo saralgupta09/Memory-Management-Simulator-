@@ -100,3 +100,4 @@ int main(int argc, char* argv[]) {
     std::cout << "Use --help for usage information\n";
     return 1;
 }
+Enhanced test suite
